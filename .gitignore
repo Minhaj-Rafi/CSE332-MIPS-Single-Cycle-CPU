@@ -1,0 +1,14 @@
+# build outputs
+*.exe
+*.o
+a.out
+/Main Project/MIPS_CPU_Project/assembler
+/Bonus Task/UpgradedMIPS32Assembler/finalassembler
+build/
+cmake-build-*/
+# ModelSim
+work/
+transcript
+*.wlf
+*.cr.mti
+*.bak
